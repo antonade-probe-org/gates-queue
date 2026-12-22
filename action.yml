@@ -1,0 +1,7 @@
+name: note
+description: prints a word
+runs:
+  using: composite
+  steps:
+    - run: echo one
+      shell: bash
