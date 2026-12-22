@@ -1,0 +1,13 @@
+name: gate
+on:
+  pull_request:
+  merge_group:
+permissions: {}
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - if: github.event_name == 'merge_group'
+        run: sleep 200
+      - run: echo done
